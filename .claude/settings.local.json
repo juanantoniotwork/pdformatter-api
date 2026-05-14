@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Move-Item \"database\\\\migrations\\\\2026_05_14_101619_create_pedidos_table.php\" \"database\\\\migrations\\\\2026_05_14_101618_create_pedidos_table.php\")",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Juan Antonio\\\\Desktop\\\\pdformatter-api\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)"
+    ]
+  }
+}
