@@ -3,7 +3,16 @@
     "allow": [
       "Bash(Move-Item \"database\\\\migrations\\\\2026_05_14_101619_create_pedidos_table.php\" \"database\\\\migrations\\\\2026_05_14_101618_create_pedidos_table.php\")",
       "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Juan Antonio\\\\Desktop\\\\pdformatter-api\" -Force)",
-      "Bash(Select-Object Name, PSIsContainer)"
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(composer require *)",
+      "Bash(php artisan *)",
+      "Bash(php -l app/Services/IaExtractionService.php)",
+      "Bash(php -l app/Http/Controllers/Empleado/PedidoController.php)",
+      "Bash(php -l app/Http/Requests/Empleado/ConfirmarPedidoRequest.php)",
+      "Bash(php -l app/Http/Controllers/Admin/StatsController.php)",
+      "Bash(php -l app/Http/Controllers/Admin/PedidoController.php)",
+      "Bash(php -l app/Http/Controllers/Admin/ExportController.php)",
+      "Bash(php -l app/Models/ExportLog.php)"
     ]
   }
 }

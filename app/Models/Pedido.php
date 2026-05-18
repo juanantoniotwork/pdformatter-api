@@ -19,11 +19,13 @@ class Pedido extends Model
         'fecha_pedido',
         'estado',
         'ia_raw_response',
+        'ia_confianza',
         'confirmado_at',
     ];
 
     protected $casts = [
-        'fecha_pedido' => 'date',
+        'fecha_pedido'  => 'date',
+        'ia_confianza'  => 'array',
         'confirmado_at' => 'datetime',
     ];
 
